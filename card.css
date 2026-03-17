@@ -1,0 +1,8 @@
+body{ 
+  display: grid
+  
+grid-template-columns: 120px 2fr auto repeat(5,2fr);
+grid-row: 2/3;
+grid-template-areas:"header,header" "sidebar, sidebar"footer,footer"
+grid-template-areas:student name;
+}
